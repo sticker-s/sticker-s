@@ -11,27 +11,27 @@
 
 ---
 
-## ▓▒░ ABOUT ME ░▒▓
+## ABOUT ME
 
 ```txt
 $ whoami
 manan sanchapara  //  computer science student  //  surat, india
 
 $ cat about.txt
-I love turning ideas into deployed reality.
-From Linux kernel drivers to full-stack web apps,
-I enjoy the chaos of problem-solving.
+I like building real projects and learning by shipping.
+Right now, I am trying to build as many real projects as I can.
+I am also learning data structures and algorithms.
+I solve problems every day to get better at them.
 
 $ cat now.txt
-[building]   uShare — a MERN stack application
-[learning]   System design and advanced React
-[grinding]   365-day LeetCode streak
+[learning]   DSA — dynamic programming and graphs
+[grinding]   420-day LeetCode streak
 [open to]    full-stack roles, internships, open source
 ```
 
 ---
 
-## ▓▒░ TECH STACK ░▒▓
+## TECH STACK
 
 <div align="center">
 
@@ -66,12 +66,12 @@ $ cat now.txt
 
 ---
 
-## ▓▒░ PLAYER STATS ░▒▓
+## PLAYER STATS
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=sticker-s&show_icons=true&bg_color=0b1020&title_color=22d3ee&text_color=cbd5e1&icon_color=f472b6&border_color=1e3a8a&border_radius=0&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sticker-s&layout=compact&bg_color=0b1020&title_color=22d3ee&text_color=cbd5e1&border_color=1e3a8a&border_radius=0&langs_count=8" alt="Top Languages" />
+<!--<img height="180em" src="https://github-readme-stats.vercel.app/api?username=sticker-s&show_icons=true&bg_color=0b1020&title_color=22d3ee&text_color=cbd5e1&icon_color=f472b6&border_color=1e3a8a&border_radius=0&include_all_commits=true&count_private=true" alt="GitHub Stats" />
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sticker-s&layout=compact&bg_color=0b1020&title_color=22d3ee&text_color=cbd5e1&border_color=1e3a8a&border_radius=0&langs_count=8" alt="Top Languages" />-->
 
 <img src="https://streak-stats.demolab.com?user=sticker-s&background=0B1020&border=1E3A8A&stroke=1E3A8A&ring=22D3EE&fire=F472B6&currStreakNum=22D3EE&sideNums=E2E8F0&currStreakLabel=F472B6&sideLabels=94A3B8&dates=64748B&border_radius=0" alt="GitHub Streak" />
 
@@ -83,7 +83,7 @@ $ cat now.txt
 
 <div align="center">
 
-## ▓▒░ CONNECT ░▒▓
+## CONNECT
 
 Open to full-stack roles, internships, and open-source collaboration.
 
