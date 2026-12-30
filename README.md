@@ -29,7 +29,6 @@ $ cat now.txt
 [open to]    full-stack roles, internships, open source
 ```
 
----
 
 ## TECH STACK
 
@@ -64,7 +63,7 @@ $ cat now.txt
 
 </div>
 
----
+
 
 ## PLAYER STATS
 
@@ -79,7 +78,6 @@ $ cat now.txt
 
 </div>
 
----
 
 <div align="center">
 
